@@ -1,3 +1,9 @@
+bogentag-calendar (0.7.5) unstable; urgency=medium
+
+  * The app icon's sky is a sunset, indigo at the top through red to orange at the horizon
+
+ -- David M. Anderson <david.anderson@excelano.com>  Mon, 30 Nov 2026 12:54:09 -0600
+
 bogentag-calendar (0.7.4) unstable; urgency=medium
 
   * Correct sunrise and sunset by up to 90 s near the date line
