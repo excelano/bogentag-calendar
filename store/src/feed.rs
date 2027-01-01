@@ -22,7 +22,7 @@ pub(crate) struct Feeds {
 impl Feeds {
     pub fn new() -> Result<Feeds, String> {
         let connector = HttpsConnectorBuilder::new()
-            .with_native_roots()
+            .with_provider_and_native_roots(rustls::crypto::aws_lc_rs::default_provider())
             .map_err(|error| format!("no trusted certificates on this system: {error}"))?
             .https_only()
             .enable_http1()

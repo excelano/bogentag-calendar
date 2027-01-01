@@ -389,7 +389,7 @@ fn is_loopback(host: &str) -> bool {
 
 fn http(username: &str, password: &str) -> Result<Http, String> {
     let connector = HttpsConnectorBuilder::new()
-        .with_native_roots()
+        .with_provider_and_native_roots(rustls::crypto::aws_lc_rs::default_provider())
         .map_err(|error| format!("no trusted certificates on this system: {error}"))?
         .https_or_http()
         .enable_http1()

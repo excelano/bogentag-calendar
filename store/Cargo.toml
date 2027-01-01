@@ -8,7 +8,8 @@ publish = false
 libdav = "0.11"
 http = "1"
 http-body-util = "0.1"
-hyper-rustls = { version = "0.27", default-features = false, features = ["http1", "native-tokio", "ring", "tls12", "logging"] }
+hyper-rustls = { version = "0.27.11", default-features = false, features = ["http1", "native-tokio", "aws-lc-rs", "tls12", "logging"] }
+rustls = { version = "0.23", default-features = false, features = ["aws-lc-rs"] }
 hyper-util = { version = "0.1", features = ["client", "client-legacy", "http1", "tokio"] }
 tower-http = { version = "0.6", features = ["auth"] }
 tokio = { version = "1", features = ["rt", "macros", "time"] }
