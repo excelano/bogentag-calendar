@@ -9,6 +9,7 @@ mod allday;
 mod app;
 mod axis;
 mod civil;
+mod command_line;
 mod day;
 mod demo;
 mod detail;
@@ -87,6 +88,7 @@ fn visuals() -> Visuals {
 }
 
 fn main() -> eframe::Result {
+    command_line::answer();
     settings::adopt_former_profile();
     let demo = std::env::args().any(|argument| argument == "--demo");
     let opening =

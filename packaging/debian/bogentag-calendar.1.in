@@ -48,6 +48,12 @@ Open on this date rather than today.
 .TP
 .BI \-\-zoom " points"
 Open with this many points per span.
+.TP
+.B \-h ", " \-\-help
+Print a summary and open no window.
+.TP
+.B \-V ", " \-\-version
+Print the version and open no window.
 .SH FILES
 .TP
 .I ~/.config/bogentag\-calendar/settings.json
