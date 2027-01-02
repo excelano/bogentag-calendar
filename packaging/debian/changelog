@@ -1,3 +1,9 @@
+bogentag-calendar (0.7.7) unstable; urgency=medium
+
+  * Secure connections use aws-lc, as rustls deprecates ring
+
+ -- David M. Anderson <david.anderson@excelano.com>  Fri, 01 Jan 2027 19:57:14 -0600
+
 bogentag-calendar (0.7.6) unstable; urgency=medium
 
   * --help and --version answer on the command line
